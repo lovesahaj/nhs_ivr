@@ -1,0 +1,3 @@
+# Direct connection to the database. Used for migrations
+DIRECT_URL="postgresql://postgres.wbbagmlbzadjipsxfsvh:kuxjo2-zabkeJ-vurdyt@aws-1-eu-north-1.pooler.supabase.com:5432/postgres"
+
